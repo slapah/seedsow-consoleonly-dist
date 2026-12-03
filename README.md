@@ -1,5 +1,14 @@
 # Seedsow FS console-only — why this build is safer
 
+**Download:** https://github.com/slapah/seedsow-consoleonly-dist/releases/tag/v1.0
+
+`seedsow-fs-consoleonly.tar.gz` · 28 MB · `sha256 b755cf944ebc9ba0dd7f7dd2849fc14b584045178baa25faa36e4c5fc8065c94`
+
+> **Assumes you already have Seedsow in place:** a Switch 2 on fw 23.0.1 with
+> **Seedsow Lullaby** (Demo or Full Game) installed and alula's seedsow launcher
+> save loaded. This kit drives that existing setup — it does not install Seedsow
+> or the launcher save for you.
+
 A comparison of the **vendored, console-tested** console-only kit against the
 published upstream (`main`), for anyone replicating the semi-untethered kaiHEN
 chain on a Switch 2 (fw 23.0.1).
